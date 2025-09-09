@@ -1,0 +1,5 @@
+{
+  "name": "AI Fitness Coach",
+  "description": "An AI-powered personal trainer that analyzes your exercise videos to provide feedback on form, identify mistakes, and offer tips for improvement.",
+  "requestFramePermissions": []
+}
